@@ -1,4 +1,4 @@
-# Install from source
+# Installation
 
 * either run `setup.py install`
 * or install via `#> python -m pip install -e .  `
