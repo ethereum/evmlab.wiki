@@ -7,5 +7,5 @@
   * [from pypi](https://github.com/ethereum/evmlab/wiki/install-from-pypi)
 * [Utilities](https://github.com/ethereum/evmlab/wiki/utils)
   * [OpViewer](https://github.com/ethereum/evmlab/wiki/utils-opviewer)
-  * [Random Statetest Fuzzer & Fuzzerweb](https://github.com/ethereum/evmlab/wiki/utils-opviewer)
-  * [Reproducer](https://github.com/ethereum/evmlab/wiki/utils-opviewer)
+  * [Random Statetest Fuzzer & Fuzzerweb](https://github.com/ethereum/evmlab/wiki/utils-fuzzer)
+  * [Reproducer](https://github.com/ethereum/evmlab/wiki/utils-reproducer)
