@@ -1,4 +1,4 @@
-# Install from PyPi
+# Installation
 
 ```
 #> virtualenv -p python3 .env3
