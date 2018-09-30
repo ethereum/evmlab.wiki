@@ -8,4 +8,5 @@
 #> virtualenv -p python3 .env3
 #> . .env3/bin/activate
 (.env3)#> pip install -e .
+(.env3)#> python -m evmlab
 ```
