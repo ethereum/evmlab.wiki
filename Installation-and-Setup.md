@@ -1,19 +1,6 @@
-# Install from source
+# Setup
 
-1. create a virtualenv
-2. install via `#> python setup.py install` or run `pip install`
+It is recommended to run evmlab inside a python virtualenv.
 
-```
-#> git clone https://github.com/ethereum/evmlab.git && cd evmlab
-#> virtualenv -p python3 .env3
-#> . .env3/bin/activate
-(.env3)#> pip install -e .  # install evmlab
-```
-
-# Install from pypi (linux)
-
-```
-#> virtualenv -p python3 .env3
-#> . .env3/bin/activate
-(.env3)#> pip install evmlab
-```
+#### [Install from PyPi (linux)](https://github.com/ethereum/evmlab/wiki/install-from-pypi)
+#### [Install from source](https://github.com/ethereum/evmlab/wiki/install-from-source)
