@@ -4,17 +4,17 @@ using ubuntu 18.06.1 version of `docker-ce` (18.06.1-ce; api version 1.38)
 
 ## setup
 
-* install evmlab with extras: *fuzztests, docker* 
+1. install evmlab with extras: *fuzztests, docker* 
 
 ```
 #> pip install -e ".[fuzztests,docker]"
 #> pip install "evmlab[fuzztests,docker]"
 ```
 
-* adjust config in `statetests.ini`   
+2. adjust config in `statetests.ini`   
 the default should actually work out-of-the-box. Make sure that configured temporary and datapaths exist.
 
-* start fuzzing
+3. start fuzzing
 ```
 (.env3)#> utilities/fuzzer.py   
 ```
