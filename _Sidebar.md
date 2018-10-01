@@ -11,6 +11,7 @@
   * [Evmtrace](https://github.com/ethereum/evmlab/wiki/evmlab-compiler)
   * [Multiapi](https://github.com/ethereum/evmlab/wiki/evmlab-compiler)
   * [source map](https://github.com/ethereum/evmlab/wiki/evmlab-compiler)
+  * [vm](https://github.com/ethereum/evmlab/wiki/evmlab-vm)
 * [Utilities](https://github.com/ethereum/evmlab/wiki/utils)
   * [OpViewer](https://github.com/ethereum/evmlab/wiki/utils-opviewer)
   * [Random Statetest Fuzzer & Fuzzerweb](https://github.com/ethereum/evmlab/wiki/utils-fuzzer)
