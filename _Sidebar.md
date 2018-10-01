@@ -5,6 +5,7 @@
 * [Installation & Setup](https://github.com/ethereum/evmlab/wiki/Installation-and-Setup)
   * [from source](https://github.com/ethereum/evmlab/wiki/install-from-source)
   * [from pypi](https://github.com/ethereum/evmlab/wiki/install-from-pypi)
+  * [from docker](https://github.com/ethereum/evmlab/wiki/install-from-docker)
 * [Evmlab](https://github.com/ethereum/evmlab/wiki/evmlab)
   * [Compiler](https://github.com/ethereum/evmlab/wiki/evmlab-compiler)
   * [Etherchain](https://github.com/ethereum/evmlab/wiki/evmlab-etherchain)
