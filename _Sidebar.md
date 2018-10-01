@@ -6,6 +6,10 @@
   * [from source](https://github.com/ethereum/evmlab/wiki/install-from-source)
   * [from pypi](https://github.com/ethereum/evmlab/wiki/install-from-pypi)
   * [from docker](https://github.com/ethereum/evmlab/wiki/install-from-docker)
+* [Utilities](https://github.com/ethereum/evmlab/wiki/utils)
+  * [OpViewer](https://github.com/ethereum/evmlab/wiki/utils-opviewer)
+  * [Random Statetest Fuzzer & Fuzzerweb](https://github.com/ethereum/evmlab/wiki/utils-fuzzer)
+  * [Reproducer](https://github.com/ethereum/evmlab/wiki/utils-reproducer)
 * [Evmlab](https://github.com/ethereum/evmlab/wiki/evmlab)
   * [Compiler](https://github.com/ethereum/evmlab/wiki/evmlab-compiler)
   * [Etherchain](https://github.com/ethereum/evmlab/wiki/evmlab-etherchain)
@@ -13,8 +17,6 @@
   * [Multiapi](https://github.com/ethereum/evmlab/wiki/evmlab-multiapi)
   * [source map](https://github.com/ethereum/evmlab/wiki/evmlab-sourcemap)
   * [vm](https://github.com/ethereum/evmlab/wiki/evmlab-vm)
-* [Utilities](https://github.com/ethereum/evmlab/wiki/utils)
-  * [OpViewer](https://github.com/ethereum/evmlab/wiki/utils-opviewer)
-  * [Random Statetest Fuzzer & Fuzzerweb](https://github.com/ethereum/evmlab/wiki/utils-fuzzer)
-  * [Reproducer](https://github.com/ethereum/evmlab/wiki/utils-reproducer)
-  
+* [HowTo](https://github.com/ethereum/evmlab/wiki/howto)
+  * [add an evm](https://github.com/ethereum/evmlab/wiki/howto-evm)
+
