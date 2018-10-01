@@ -9,3 +9,4 @@
   * [OpViewer](https://github.com/ethereum/evmlab/wiki/utils-opviewer)
   * [Random Statetest Fuzzer & Fuzzerweb](https://github.com/ethereum/evmlab/wiki/utils-fuzzer)
   * [Reproducer](https://github.com/ethereum/evmlab/wiki/utils-reproducer)
+  * [Compiler](https://github.com/ethereum/evmlab/wiki/utils-compiler)
