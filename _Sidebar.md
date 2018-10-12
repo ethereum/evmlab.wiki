@@ -9,6 +9,7 @@
 * [Utilities](https://github.com/ethereum/evmlab/wiki/utils)
   * [OpViewer](https://github.com/ethereum/evmlab/wiki/utils-opviewer)
   * [Random Statetest Fuzzer & Fuzzerweb](https://github.com/ethereum/evmlab/wiki/utils-fuzzer)
+    * [minimize testcases](https://github.com/ethereum/evmlab/wiki/utils-fuzzer-minimizer)
   * [Reproducer](https://github.com/ethereum/evmlab/wiki/utils-reproducer)
 * [Evmlab](https://github.com/ethereum/evmlab/wiki/evmlab)
   * [Compiler](https://github.com/ethereum/evmlab/wiki/evmlab-compiler)
