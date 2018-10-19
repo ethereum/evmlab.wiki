@@ -23,3 +23,5 @@ the default should actually work out-of-the-box. Make sure that configured tempo
   * **--> FIX:** `docker container rm "/parity"` and `docker container rm "/geth"`
 * Docker API version error
   * **--> FIX:** `upgrade docker-ce to latest version`
+* update container images
+  * delete the docker images and run `fuzzer.py` which will download the images again: `docker image rm ethereum/client-go:alltools-latest --force` and `docker image rm  holiman/parityvm --force`
